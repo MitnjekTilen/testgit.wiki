@@ -1,4 +1,4 @@
-**# Dobrodošli **
+# **Dobrodošli**
 
 ## **# Kaj smo mi?**
 smo podjetje, ki ponuja lastno urejanje slik preko spleta. 
